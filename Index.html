@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Timeless Conceptz — Growth & Conversion Agency</title>
+  <meta name="description" content="Timeless Conceptz — Growth-focused marketing, SEO, conversion optimization and support for online stores and digital businesses." />
+  <meta name="theme-color" content="#ff6b6b" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fallback fonts + small custom styles -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+    :root{
+      --brand-1: #ff6b6b; /* coral */
+      --brand-2: #4ecdc4; /* teal */
+      --accent: linear-gradient(90deg,var(--brand-1),var(--brand-2));
+    }
+    html,body { font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+    .gradient-text { background: var(--accent); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .floating-support { width: 64px; height: 64px; border-radius: 999px; display:flex; align-items:center; justify-content:center; box-shadow:0 10px 30px rgba(0,0,0,0.12); cursor:pointer; }
+    .support-menu { width: 320px; max-width: calc(100vw - 40px); border-radius: 14px; box-shadow:0 20px 60px rgba(0,0,0,0.12);}
+    .btn-brand { background: linear-gradient(90deg,#ff6b6b,#4ecdc4); color:white }
+    .btn-ghost { background: rgba(255,255,255,0.9); border: 1px solid #eee; }
+    /* Modal */
+    .modal-backdrop { background: rgba(0,0,0,0.45); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+<script>
+  // Updated config with your live channels
+  const CONFIG = {
+    brandName: "Timeless Conceptz",
+    logoUrl: "https://i.pinimg.com/736x/dd/68/f7/dd68f782c7a3e6b5b84dd1de7a5b3d1c.jpg",
+    whatsappNumber: "17016597726",         // E.164 without plus for wa.me
+    phoneNumberDisplay: "+1 (701) 659-7726",
+    telegramUsername: "timeless_digitalz",
+    contactEmail: "Timelessdigitalmarketing8@gmail.com",
+    shortTagline: "Growth & Conversion Agency",
+    locations: ["Nigeria","UK","US"]
+  };
+</script>
+
+<!-- NAV / HEADER -->
+<header class="bg-white/90 sticky top-0 z-40 backdrop-blur-sm border-b">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <img id="logo-header" src="" alt="Timeless Conceptz logo" class="w-12 h-12 rounded-full object-cover border-2 border-gray-100 shadow-sm" />
+      <div>
+        <div class="text-lg font-extrabold text-gray-900" id="brandName">Timeless Conceptz</div>
+        <div class="text-xs text-gray-500" id="brandTag">Growth & Conversion Agency</div>
+      </div>
+    </div>
+
+    <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+      <a href="#services" class="hover:text-pink-600">Services</a>
+      <a href="#results" class="hover:text-pink-600">Results</a>
+      <a href="#testimonials" class="hover:text-pink-600">Testimonials</a>
+      <a href="#contact" class="hover:text-pink-600">Contact</a>
+      <a href="#" id="nav-email" class="ml-2 px-4 py-2 rounded-lg border border-gray-200 hover:bg-gray-50">contact</a>
+    </nav>
+
+    <div class="md:hidden">
+      <button id="mobileMenuBtn" aria-expanded="false" class="p-2 rounded-lg bg-gray-100 hover:bg-gray-200">
+        <svg class="w-5 h-5 text-gray-700" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Panel -->
+  <div id="mobilePanel" class="hidden md:hidden border-t bg-white/95">
+    <div class="px-6 py-4 flex flex-col gap-3">
+      <a href="#services" class="py-2 rounded-lg hover:bg-gray-50">Services</a>
+      <a href="#results" class="py-2 rounded-lg hover:bg-gray-50">Results</a>
+      <a href="#testimonials" class="py-2 rounded-lg hover:bg-gray-50">Testimonials</a>
+      <a href="#contact" class="py-2 rounded-lg hover:bg-gray-50">Contact</a>
+      <a href="#" id="mobileCall" class="mt-2 inline-block w-full text-center bg-gradient-to-r from-pink-500 to-purple-600 text-white py-3 rounded-lg">Call / WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="bg-white">
+  <div class="max-w-7xl mx-auto px-6 py-20 lg:py-28 grid lg:grid-cols-2 gap-12 items-center">
+    <div>
+      <div class="inline-flex items-center gap-3 px-3 py-1 rounded-full bg-pink-50 text-pink-600 font-semibold text-sm mb-6 shadow-sm">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none"><path d="M12 2v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/></svg>
+        Trusted growth partner for online businesses
+      </div>
+
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight">
+        We power digital stores & businesses with <span class="gradient-text">measurable growth</span>
+      </h1>
+
+      <p class="mt-6 text-lg text-gray-600 max-w-2xl">
+        Conversion optimization, SEO, checkout fixes, retention systems and multi-channel support — built for founders who want serious results, not vanity metrics.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-4 items-center">
+        <a id="ctaCall" href="#" target="_blank" class="btn-brand inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold shadow hover:opacity-95">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M21 12.3a8.5 8.5 0 10-9.1 8.3L21 21l-1.9-7.2a8.3 8.3 0 001.9-1.5z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Call / WhatsApp
+        </a>
+
+        <a id="ctaTelegram" href="#" target="_blank" class="bg-blue-600 text-white inline-flex items-center gap-2 px-5 py-3 rounded-xl font-semibold shadow hover:opacity-95">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Telegram
+        </a>
+
+        <a id="ctaEmail" href="#" class="px-5 py-3 rounded-xl border border-gray-200 hover:bg-gray-50">Email Us</a>
+      </div>
+
+      <div class="mt-8 flex items-center gap-6 text-sm text-gray-600">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-green-50 flex items-center justify-center text-green-600 font-bold">250+</div>
+          <div>
+            <div class="font-semibold">Stores Optimized</div>
+            <div class="text-xs text-gray-500">Real projects, real impact</div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-blue-600 font-bold">98%</div>
+          <div>
+            <div class="font-semibold">Avg Success Rate</div>
+            <div class="text-xs text-gray-500">Measured by KPIs</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- visual / card -->
+    <div class="relative">
+      <div class="rounded-3xl bg-gradient-to-br from-pink-50 to-purple-50 p-8 shadow-2xl border">
+        <div class="flex items-center gap-4">
+          <img id="hero-expert" src="" alt="Expert" class="w-20 h-20 rounded-full object-cover border-4 border-white shadow-lg" />
+          <div>
+            <div class="font-extrabold">Sarah — Conversion Expert</div>
+            <div class="text-sm text-pink-600 font-semibold">E-commerce Specialist • 7+ yrs</div>
+          </div>
+        </div>
+
+        <div class="mt-6 text-gray-700">
+          <p class="font-semibold">Free Store Audit</p>
+          <p class="mt-2 text-sm">We scan your store for hidden leaks and give a prioritized action plan — no fluff.</p>
+        </div>
+
+        <div class="mt-6 grid grid-cols-2 gap-3">
+          <div class="p-3 rounded-lg bg-white/90 border">
+            <div class="text-sm font-bold">Cart Recovery</div>
+            <div class="text-xs text-gray-500 mt-1">Automated sequences that win back revenue</div>
+          </div>
+          <div class="p-3 rounded-lg bg-white/90 border">
+            <div class="text-sm font-bold">SEO Wins</div>
+            <div class="text-xs text-gray-500 mt-1">Product pages that rank and convert</div>
+          </div>
+          <div class="p-3 rounded-lg bg-white/90 border">
+            <div class="text-sm font-bold">Checkout UX</div>
+            <div class="text-xs text-gray-500 mt-1">Fewer steps, more payments</div>
+          </div>
+          <div class="p-3 rounded-lg bg-white/90 border">
+            <div class="text-sm font-bold">Retention</div>
+            <div class="text-xs text-gray-500 mt-1">Loyalty paths + repeat purchase systems</div>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <a href="#contact" class="inline-block px-5 py-3 rounded-lg bg-white text-gray-900 font-semibold shadow">Request Audit</a>
+        </div>
+      </div>
+
+      <!-- subtle badge -->
+      <div class="absolute -left-4 -top-6 bg-white rounded-full p-3 shadow">
+        <img id="logo-small" src="" alt="logo small" class="w-10 h-10 rounded-full object-cover" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-extrabold text-center mb-6">Services Designed for Growth</h2>
+    <p class="text-center text-gray-600 mb-10 max-w-3xl mx-auto">From start-ups to enterprises — strategies that move metrics: traffic, conversion, retention and average order value.</p>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="p-6 bg-white rounded-2xl shadow">
+        <h3 class="font-bold mb-2">Conversion Rate Optimization</h3>
+        <p class="text-gray-600 mb-4">A/B testing, UX fixes, checkout streamlining and trust signals that lift conversion rates.</p>
+        <ul class="text-sm text-gray-600 space-y-2">
+          <li>• Checkout optimization</li>
+          <li>• Product page auditing</li>
+          <li>• Trust & review systems</li>
+        </ul>
+      </div>
+
+      <div class="p-6 bg-white rounded-2xl shadow">
+        <h3 class="font-bold mb-2">SEO & Growth Marketing</h3>
+        <p class="text-gray-600 mb-4">On-page, technical and content strategy to drive qualified organic traffic.</p>
+        <ul class="text-sm text-gray-600 space-y-2">
+          <li>• Product SEO</li>
+          <li>• Content funnels</li>
+          <li>• Google Shopping setup</li>
+        </ul>
+      </div>
+
+      <div class="p-6 bg-white rounded-2xl shadow">
+        <h3 class="font-bold mb-2">Support & Retention</h3>
+        <p class="text-gray-600 mb-4">Triggered email flows, loyalty systems and post-purchase funnels that drive repeat purchases.</p>
+        <ul class="text-sm text-gray-600 space-y-2">
+          <li>• Abandoned cart flows</li>
+          <li>• Win-back sequences</li>
+          <li>• Customer journeys</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS / CASES -->
+<section id="results" class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-extrabold text-center mb-6">Real Results — Real Stores</h2>
+    <p class="text-center text-gray-600 mb-10">Examples of measurable impact our clients see after working with us.</p>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <article class="bg-gray-50 rounded-2xl p-6 shadow">
+        <img src="https://images.unsplash.com/photo-1521510895911-2b3b9e2b9f6b?q=80&w=1200&auto=format&fit=crop" alt="" class="w-full h-40 object-cover rounded-lg mb-4" />
+        <h3 class="font-bold mb-2">Fashion Store — +180% Revenue</h3>
+        <p class="text-sm text-gray-600">Optimized checkout and product page structure to turn visitors into buyers.</p>
+      </article>
+
+      <article class="bg-gray-50 rounded-2xl p-6 shadow">
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" alt="" class="w-full h-40 object-cover rounded-lg mb-4" />
+        <h3 class="font-bold mb-2">Electronics — +340% Organic Traffic</h3>
+        <p class="text-sm text-gray-600">Technical SEO and product content that ranks and converts.</p>
+      </article>
+
+      <article class="bg-gray-50 rounded-2xl p-6 shadow">
+        <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop" alt="" class="w-full h-40 object-cover rounded-lg mb-4" />
+        <h3 class="font-bold mb-2">Beauty — 5x Retention Lift</h3>
+        <p class="text-sm text-gray-600">Trust-building design and messaging + retention flows.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-extrabold mb-6">What clients say</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <blockquote class="bg-white p-6 rounded-2xl shadow">
+        <p class="font-semibold">"Our abandoned cart dropped from 70% to 35% — added $2k/month."</p>
+        <cite class="text-sm text-gray-500 mt-3 block">— Adaobi E., Fashion</cite>
+      </blockquote>
+
+      <blockquote class="bg-white p-6 rounded-2xl shadow">
+        <p class="font-semibold">"Ranked #1 for competitive keywords and tripled organic sales."</p>
+        <cite class="text-sm text-gray-500 mt-3 block">— James O., Electronics</cite>
+      </blockquote>
+
+      <blockquote class="bg-white p-6 rounded-2xl shadow">
+        <p class="font-semibold">"Design + trust signals turned browsers into consistent buyers."</p>
+        <cite class="text-sm text-gray-500 mt-3 block">— Maryam A., Beauty</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / CTA -->
+<section id="contact" class="py-16 bg-white">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-extrabold mb-4">Ready to scale? Let's talk.</h2>
+    <p class="text-gray-600 mb-6">Free store audit and prioritized action plan — delivered within 48 hours after initial chat.</p>
+
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a id="contactCall" href="#" target="_blank" class="btn-brand px-6 py-3 rounded-full font-semibold inline-flex items-center gap-3 justify-center">
+        💬 Call / WhatsApp
+      </a>
+
+      <a id="contactTelegram" href="#" target="_blank" class="bg-blue-600 text-white px-6 py-3 rounded-full font-semibold inline-flex items-center gap-3 justify-center">
+        📱 Telegram
+      </a>
+
+      <a id="contactEmail" href="#" class="px-6 py-3 rounded-full border border-gray-200 inline-flex items-center gap-3 justify-center">
+        ✉️ Email
+      </a>
+    </div>
+
+    <p class="text-xs text-gray-400 mt-6">Or submit a ticket at <a href="mailto:Timelessdigitalmarketing8@gmail.com" class="underline">Timelessdigitalmarketing8@gmail.com</a></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-white py-8">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+    <div>
+      <img id="footer-logo" src="" alt="Timeless Conceptz" class="w-28 h-28 rounded-full object-cover mb-4" />
+      <p class="text-gray-300">Timeless Conceptz — Growth & Conversion Agency. We help online businesses scale profitably.</p>
+    </div>
+
+    <div>
+      <h4 class="font-bold mb-3">Quick Links</h4>
+      <ul class="text-gray-300 space-y-2 text-sm">
+        <li><a href="#services" class="hover:underline">Services</a></li>
+        <li><a href="#results" class="hover:underline">Results</a></li>
+        <li><a href="#testimonials" class="hover:underline">Testimonials</a></li>
+        <li><a href="#contact" class="hover:underline">Contact</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="font-bold mb-3">Contact</h4>
+      <p class="text-gray-300 text-sm">Phone: <a id="footer-phone" href="#" class="underline"></a></p>
+      <p class="text-gray-300 text-sm">Telegram: <a id="footer-telegram" href="#" class="underline"></a></p>
+      <p class="text-gray-300 text-sm">Email: <a id="footer-email" href="#" class="underline"></a></p>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 mt-6 text-xs text-gray-500 text-center">
+    © <span id="year"></span> Timeless Conceptz. All rights reserved.
+  </div>
+</footer>
+
+<!-- Floating Multi-channel Support + Modal -->
+<div id="supportFab" class="fixed right-6 bottom-6 z-50">
+  <div id="fabButton" class="floating-support btn-brand p-3" title="Support">
+    <svg class="w-7 h-7 text-white" viewBox="0 0 24 24" fill="none"><path d="M21 12.3a8.5 8.5 0 10-9.1 8.3L21 21l-1.9-7.2a8.3 8.3 0 001.9-1.5z" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+
+  <!-- Menu (hidden by default) -->
+  <div id="supportMenu" class="hidden mt-4 support-menu bg-white p-4">
+    <div class="flex items-center justify-between mb-3">
+      <div>
+        <div class="font-extrabold">Need help now?</div>
+        <div class="text-sm text-gray-500">Choose a channel — we respond fast.</div>
+      </div>
+      <button id="closeSupport" class="text-gray-400 hover:text-gray-600">✕</button>
+    </div>
+
+    <div class="grid gap-3">
+      <a id="fabWhatsApp" href="#" target="_blank" class="inline-flex items-center gap-3 px-4 py-3 rounded-lg btn-brand">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M21 12.3a8.5 8.5 0 10-9.1 8.3L21 21l-1.9-7.2a8.3 8.3 0 001.9-1.5z" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        WhatsApp
+      </a>
+
+      <a id="fabTelegram" href="#" target="_blank" class="inline-flex items-center gap-3 px-4 py-3 rounded-lg bg-blue-600 text-white">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Telegram
+      </a>
+
+      <a id="fabEmail" href="#" class="inline-flex items-center gap-3 px-4 py-3 rounded-lg btn-ghost">
+        <svg class="w-5 h-5 text-gray-700" viewBox="0 0 24 24" fill="none"><path d="M3 8l8.5 6L20 8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Email
+      </a>
+
+      <a id="fabTicket" href="#" class="inline-flex items-center gap-3 px-4 py-3 rounded-lg border border-gray-200 text-gray-700">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M3 7h18M3 17h18M3 12h18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        Submit Ticket
+      </a>
+    </div>
+
+    <p class="text-xs text-gray-400 mt-3">Prefer email? Reply to <span id="menu-email" class="font-medium">Timelessdigitalmarketing8@gmail.com</span></p>
+  </div>
+</div>
+
+<!-- Welcome Modal (auto-open once) -->
+<div id="welcomeModal" class="fixed inset-0 hidden items-center justify-center z-60">
+  <div class="modal-backdrop absolute inset-0"></div>
+  <div class="relative bg-white rounded-2xl p-6 w-full max-w-md mx-4 shadow-2xl">
+    <div class="flex justify-between items-start gap-4">
+      <div>
+        <h3 class="text-xl font-extrabold">Welcome — Need help fast?</h3>
+        <p class="text-gray-600 mt-2 text-sm">Pick the channel you prefer — WhatsApp, Telegram or Email. We answer fast and can start your free audit immediately.</p>
+      </div>
+      <button id="closeModal" class="text-gray-400 hover:text-gray-600">✕</button>
+    </div>
+
+    <div class="mt-4 grid gap-3">
+      <a id="modalWhatsApp" href="#" class="inline-flex items-center justify-center gap-3 px-4 py-3 rounded-lg btn-brand">
+        💬 WhatsApp — <span class="ml-2 font-semibold">Chat now</span>
+      </a>
+      <a id="modalTelegram" href="#" class="inline-flex items-center justify-center gap-3 px-4 py-3 rounded-lg bg-blue-600 text-white">
+        📱 Telegram — <span class="ml-2 font-semibold">Message</span>
+      </a>
+      <a id="modalEmail" href="#" class="inline-flex items-center justify-center gap-3 px-4 py-3 rounded-lg btn-ghost">
+        ✉️ Email — <span class="ml-2 font-semibold">Send message</span>
+      </a>
+      <a id="modalAudit" href="#contact" class="inline-flex items-center justify-center gap-3 px-4 py-3 rounded-lg border border-gray-200">
+        🔍 Request Free Audit
+      </a>
+    </div>
+
+    <label class="flex items-center gap-2 text-xs text-gray-500 mt-3">
+      <input id="dontShow" type="checkbox" class="w-4 h-4" />
+      Don't show this again
+    </label>
+  </div>
+</div>
+
+<!-- Small script to wire up links + mobile toggle + support menu + modal -->
+<script>
+  (function () {
+    // Fill in dynamic bits
+    const logo = CONFIG.logoUrl;
+    document.getElementById('logo-header').src = logo;
+    document.getElementById('logo-small').src = logo;
+    document.getElementById('hero-expert').src = "https://images.unsplash.com/photo-1544723795-3fb6469f5b39?q=80&w=1200&auto=format&fit=crop"; // pro expert photo
+    document.getElementById('footer-logo').src = logo;
+    document.getElementById('brandName').innerText = CONFIG.brandName;
+    document.getElementById('brandTag').innerText = CONFIG.shortTagline || "Growth & Conversion Agency";
+    document.getElementById('menu-email').innerText = CONFIG.contactEmail;
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    // New hero/case images (realistic)
+    // replace results images (they are static in HTML already pointing to unsplash)
+    // Contact links (WhatsApp, Telegram, Email, tel)
+    const wa = "https://wa.me/" + encodeURIComponent(CONFIG.whatsappNumber);
+    const tel = "tel:" + (CONFIG.whatsappNumber.startsWith("+") ? CONFIG.whatsappNumber : "+" + CONFIG.whatsappNumber);
+    const tg = "https://t.me/" + encodeURIComponent(CONFIG.telegramUsername);
+    const mail = "mailto:" + CONFIG.contactEmail;
+
+    // Wire CTAs
+    document.getElementById('ctaCall').href = wa;
+    document.getElementById('ctaTelegram').href = tg;
+    document.getElementById('ctaEmail').href = mail;
+    document.getElementById('contactCall').href = wa;
+    document.getElementById('contactTelegram').href = tg;
+    document.getElementById('contactEmail').href = mail;
+
+    // footer fields
+    document.getElementById('footer-phone').innerText = CONFIG.phoneNumberDisplay;
+    document.getElementById('footer-phone').href = tel;
+    document.getElementById('footer-telegram').innerText = tg;
+    document.getElementById('footer-telegram').href = tg;
+    document.getElementById('footer-email').href = mail;
+    document.getElementById('footer-email').innerText = CONFIG.contactEmail;
+
+    // mobile quick links
+    const mobileCall = document.getElementById('mobileCall');
+    if (mobileCall) mobileCall.href = wa;
+    const navEmail = document.getElementById('nav-email');
+    navEmail.href = mail;
+
+    // FAB & menu
+    const fab = document.getElementById('fabButton');
+    const menu = document.getElementById('supportMenu');
+    const closeSupport = document.getElementById('closeSupport');
+    const supportFab = document.getElementById('supportFab');
+
+    function openMenu() { menu.classList.remove('hidden'); }
+    function closeMenu() { menu.classList.add('hidden'); }
+
+    fab && fab.addEventListener('click', function (e) {
+      e.stopPropagation();
+      menu.classList.toggle('hidden');
+    });
+
+    closeSupport && closeSupport.addEventListener('click', function () { closeMenu(); });
+
+    // close menu if clicking outside
+    document.addEventListener('click', function (e) {
+      if (!supportFab.contains(e.target)) closeMenu();
+    });
+
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+
+    // menu links
+    document.getElementById('fabWhatsApp').href = wa;
+    document.getElementById('fabTelegram').href = tg;
+    document.getElementById('fabEmail').href = mail;
+    document.getElementById('fabTicket').href = mail + "?subject=Support%20Ticket%20Request";
+
+    // Modal logic: auto-open once unless user checks "don't show again"
+    const modal = document.getElementById('welcomeModal');
+    const closeModal = document.getElementById('closeModal');
+    const modalWhatsApp = document.getElementById('modalWhatsApp');
+    const modalTelegram = document.getElementById('modalTelegram');
+    const modalEmail = document.getElementById('modalEmail');
+    const modalAudit = document.getElementById('modalAudit');
+    const dontShow = document.getElementById('dontShow');
+
+    modalWhatsApp.href = wa;
+    modalTelegram.href = tg;
+    modalEmail.href = mail;
+    modalAudit.href = "#contact";
+
+    function showModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+    function hideModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    closeModal && closeModal.addEventListener('click', hideModal);
+
+    // Respect localStorage flag
+    try {
+      const blocked = localStorage.getItem('welcome_modal_hide');
+      if (!blocked) {
+        // small delay so page loads and user sees hero
+        setTimeout(showModal, 800);
+      }
+    } catch (e) { setTimeout(showModal, 800); }
+
+    // checkbox behavior
+    dontShow && dontShow.addEventListener('change', function () {
+      try {
+        if (dontShow.checked) localStorage.setItem('welcome_modal_hide', '1'); else localStorage.removeItem('welcome_modal_hide');
+      } catch (e) {}
+    });
+
+    // clicking outside modal closes it
+    document.addEventListener('click', function (e) {
+      if (!modal.classList.contains('hidden')) {
+        const container = modal.querySelector('.relative') || modal.querySelector('div.relative') || modal.children[1];
+        if (container && !container.contains(e.target) && !modal.contains(e.target)) { hideModal(); }
+      }
+    });
+
+  })();
+</script>
+</body>
+</html>
